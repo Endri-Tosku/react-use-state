@@ -10,7 +10,7 @@ function AccordionList() {
                 {languages.map((languages) => (
                     <AccordionItem key={languages.id}
                         title={languages.title}
-                        content={languages.description}
+                        description={languages.description}
                     />
                 ))}
             </div>

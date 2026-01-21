@@ -1,8 +1,26 @@
-function AccordionItem() {
+import { useState } from "react"
+
+function AccordionItem(props) {
+
+    // settiamo la var di stato del componente per gestire l'apertura
+    const [isOpen, setIsOpen] = useState(false);
+
+    // destrutturiamo props
+    const { title, description } = props;
+
+    // funzione di gestione valore Open
+    function handleOpen() {
+        // setto il valore booleano al suo esatto opposto
+        setIsOpen((current) => !current);
+    }
+
     return (
         <>
-            <button className="accordion-button"></button>
-            <p className="accordion-body"></p>
+            <button onClick={handleOpen}
+                className="accordion-button">{title}
+            </button>
+
+            {isOpen && <p>{description}</p>}
         </>
     )
 }
