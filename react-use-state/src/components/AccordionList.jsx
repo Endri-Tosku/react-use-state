@@ -1,0 +1,21 @@
+import languages from "./languages";
+import AccordionItem from "./AccordionItem";
+function AccordionList() {
+    return (
+
+        <div className="container">
+            <h1>Learn Webb development</h1>
+
+            <div className="accordion-item">
+                {languages.map((languages) => (
+                    <AccordionItem key={languages.id}
+                        title={languages.title}
+                        content={languages.description}
+                    />
+                ))}
+            </div>
+        </div>
+    )
+}
+
+export default AccordionList
