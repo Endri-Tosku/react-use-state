@@ -19,8 +19,9 @@ function AccordionItem(props) {
             <button onClick={handleOpen}
                 className="accordion-button">{title}
             </button>
-
-            {isOpen && <p>{description}</p>}
+            <div className="description-card">
+                {isOpen && <p>{description}</p>}
+            </div>
         </>
     )
 }

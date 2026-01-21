@@ -3,3 +3,57 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+body {
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+.c-tot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.container {
+
+  background-color: white;
+  width: 100%;
+}
+
+h1 {
+  margin-bottom: 5px;
+  text-align: left;
+
+}
+
+.accordion-item {
+  display: flex;
+  width: 100%;
+}
+
+.accordion-button {
+  padding: 10px;
+  cursor: pointer;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 6px;
+  font-size: medium;
+  transition: background-color 0.3s;
+}
+
+.accordion-button:hover {
+  background-color: #0056b3;
+}
+
+.description-card {
+  background-color: #f1f1f1;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: left;
+}
